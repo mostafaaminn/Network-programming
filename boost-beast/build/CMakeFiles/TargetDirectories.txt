@@ -1,0 +1,3 @@
+/home/moustafa-amin/boost-beast/build/CMakeFiles/mybeast.dir
+/home/moustafa-amin/boost-beast/build/CMakeFiles/edit_cache.dir
+/home/moustafa-amin/boost-beast/build/CMakeFiles/rebuild_cache.dir
