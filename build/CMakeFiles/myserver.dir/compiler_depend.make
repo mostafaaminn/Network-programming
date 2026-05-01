@@ -1156,6 +1156,50 @@ CMakeFiles/myserver.dir/server.cpp.o: /home/moustafa-amin/client-server/server.c
   /usr/lib/gcc/aarch64-linux-gnu/15/include/stdint.h \
   /usr/lib/gcc/aarch64-linux-gnu/15/include/syslimits.h
 
+myserver: /lib/aarch64-linux-gnu/libc.so.6 \
+  /lib/aarch64-linux-gnu/libm.so.6 \
+  /lib/aarch64-linux-gnu/libmvec.so.1 \
+  /lib/ld-linux-aarch64.so.1 \
+  /usr/lib/aarch64-linux-gnu/libc_nonshared.a \
+  /usr/lib/aarch64-linux-gnu/Scrt1.o \
+  /usr/lib/aarch64-linux-gnu/crti.o \
+  /usr/lib/aarch64-linux-gnu/crtn.o \
+  /usr/lib/aarch64-linux-gnu/libc.so \
+  /usr/lib/aarch64-linux-gnu/libgcc_s.so.1 \
+  /usr/lib/aarch64-linux-gnu/libm.so \
+  /usr/lib/gcc/aarch64-linux-gnu/15/crtbeginS.o \
+  /usr/lib/gcc/aarch64-linux-gnu/15/crtendS.o \
+  /usr/lib/gcc/aarch64-linux-gnu/15/libgcc.a \
+  /usr/lib/gcc/aarch64-linux-gnu/15/libgcc_s.so \
+  /usr/lib/gcc/aarch64-linux-gnu/15/libstdc++.so \
+  CMakeFiles/myserver.dir/server.cpp.o
+
+
+CMakeFiles/myserver.dir/server.cpp.o:
+
+/usr/lib/gcc/aarch64-linux-gnu/15/libgcc_s.so:
+
+/usr/lib/gcc/aarch64-linux-gnu/15/libgcc.a:
+
+/usr/lib/gcc/aarch64-linux-gnu/15/crtendS.o:
+
+/usr/lib/gcc/aarch64-linux-gnu/15/crtbeginS.o:
+
+/usr/lib/aarch64-linux-gnu/libm.so:
+
+/usr/lib/aarch64-linux-gnu/crtn.o:
+
+/usr/lib/aarch64-linux-gnu/crti.o:
+
+/usr/lib/aarch64-linux-gnu/Scrt1.o:
+
+/usr/lib/aarch64-linux-gnu/libc_nonshared.a:
+
+/lib/aarch64-linux-gnu/libmvec.so.1:
+
+/lib/aarch64-linux-gnu/libm.so.6:
+
+/lib/aarch64-linux-gnu/libc.so.6:
 
 /usr/lib/gcc/aarch64-linux-gnu/15/include/syslimits.h:
 
@@ -1799,6 +1843,8 @@ CMakeFiles/myserver.dir/server.cpp.o: /home/moustafa-amin/client-server/server.c
 
 /usr/include/aarch64-linux-gnu/bits/types/__FILE.h:
 
+/usr/lib/gcc/aarch64-linux-gnu/15/libstdc++.so:
+
 /usr/include/aarch64-linux-gnu/bits/siginfo-arch.h:
 
 /usr/include/boost/asio/detail/impl/null_event.ipp:
@@ -2177,6 +2223,8 @@ CMakeFiles/myserver.dir/server.cpp.o: /home/moustafa-amin/client-server/server.c
 
 /usr/include/c++/15/bits/stl_function.h:
 
+/usr/lib/aarch64-linux-gnu/libgcc_s.so.1:
+
 /usr/include/boost/asio/generic/basic_endpoint.hpp:
 
 /usr/include/boost/asio/ip/impl/address_v4.ipp:
@@ -2452,6 +2500,8 @@ CMakeFiles/myserver.dir/server.cpp.o: /home/moustafa-amin/client-server/server.c
 /usr/include/boost/preprocessor/arithmetic/detail/is_minimum_number.hpp:
 
 /usr/include/c++/15/istream:
+
+/lib/ld-linux-aarch64.so.1:
 
 /usr/include/boost/asio/detail/composed_work.hpp:
 
@@ -2988,6 +3038,8 @@ CMakeFiles/myserver.dir/server.cpp.o: /home/moustafa-amin/client-server/server.c
 /usr/include/boost/numeric/conversion/sign_mixture_enum.hpp:
 
 /usr/include/boost/numeric/conversion/udt_builtin_mixture_enum.hpp:
+
+/usr/lib/aarch64-linux-gnu/libc.so:
 
 /usr/include/boost/operators.hpp:
 
